@@ -1,0 +1,15 @@
+import pandas as pd
+# Load student dataset
+"students = pd.read_csv(""dataset/StudentsPerformance.csv"")"
+# Display first 5 records
+"print(""STUDENT DATA"")"
+print(students.head())
+# Display total rows and columns
+"print(""\nDataset Shape:"")"
+print(students.shape)
+# Display column names
+"print(""\nColumn Names:"")"
+print(students.columns.tolist())
+# Display dataset information
+"print(""\nDataset Information:"")"
+print(students.info())
